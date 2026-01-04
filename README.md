@@ -34,7 +34,7 @@ The player must strategically place towers using limited resources—to damage o
 * Real-time combat with health bars and visual feedback
 * SFML-based UI (map, sidebar, resources, game over screen)
 
-## Core Technical Concepts
+## Core game Logic
 
 <img width="1700" height="500" alt="image" src="https://github.com/user-attachments/assets/bd6e8b8f-d4d7-47bf-8145-74908f2592df" />
 
@@ -77,9 +77,15 @@ The player must strategically place towers using limited resources—to damage o
 * Blocked tiles (towers)
 * Special tunnel tiles
 
+<img width="698" height="451" alt="image" src="https://github.com/user-attachments/assets/68587a22-e3f8-4d33-bc9c-f07e9d9393b4" />
+
+
 ## Project Structure
-****************image************
-~~
+
+<img width="1022" height="691" alt="uml drawio" src="https://github.com/user-attachments/assets/dc42e5a4-0c39-4d51-a0f1-e38dc1137361" />
+
+
+~~~
 ├── main.cpp          # Game controller & main loop
 ├── Map.h / Map.cpp   # Grid, tiles, and rendering
 ├── Creature.h/.cpp   # Enemy logic, states, movement
@@ -87,17 +93,8 @@ The player must strategically place towers using limited resources—to damage o
 ├── Pathfinder.h/.cpp# A* pathfinding implementation
 ├── Tile.h            # Tile structure and types
 ├── assets/           # Textures, fonts
-~~
+~~~
 
-## Testing & Validation
-The game was validated using structured functional test cases, including:
-* Creature navigation & treasure stealing
-* Tower placement rules & material deduction
-* Dynamic path recalculation
-* Fully blocked path handling
-* Combat, health reduction, and rewards
-* Game-over condition
-All test cases passed successfully.
 
 ## Final Results
 The final version includes:
@@ -114,13 +111,6 @@ The final version includes:
 * Debugging complex interactions between logic and rendering
 * Designing fallback logic to prevent deadlocks in gameplay
 
-## Future Improvements
-
-* Additional creature types and waves
-* Tower upgrades and special abilities
-* Sound effects and animations
-* Smarter enemy AI behaviors
-* Performance optimizations for large maps
 
 ## License
 This project was developed for academic purposes as part of the VIBOT Master’s program.
