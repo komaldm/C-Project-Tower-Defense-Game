@@ -77,12 +77,15 @@ The player must strategically place towers using limited resources—to damage o
 * Blocked tiles (towers)
 * Special tunnel tiles
 
-<img width="698" height="451" alt="image" src="https://github.com/user-attachments/assets/68587a22-e3f8-4d33-bc9c-f07e9d9393b4" />
-
+<p align="center">
+  <img width="500" height="400" alt="image" src="https://github.com/user-attachments/assets/68587a22-e3f8-4d33-bc9c-f07e9d9393b4" />
+</p>
 
 ## Project Structure
 
-<img width="1022" height="691" alt="uml drawio" src="https://github.com/user-attachments/assets/dc42e5a4-0c39-4d51-a0f1-e38dc1137361" />
+<p align="center">
+  <img width="800" height="600" alt="uml drawio" src="https://github.com/user-attachments/assets/dc42e5a4-0c39-4d51-a0f1-e38dc1137361" />
+</p>
 
 
 ~~~
