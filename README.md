@@ -107,6 +107,10 @@ The final version includes:
 * Clear visual feedback (health bars, firing lines)
 * Game over screen and UI indicators
 
+<p align="center">
+  <video width="800" height="600" alt="uml drawio" src="https://github.com/user-attachments/assets/cf1b84c9-3414-4dd3-bb13-ef06933c177d" />
+</p>2
+
 ## Key Learnings
 * Practical implementation of A* in dynamic environments
 * Managing real-time updates efficiently
@@ -117,3 +121,5 @@ The final version includes:
 
 ## License
 This project was developed for academic purposes as part of the VIBOT Master’s program.
+
+
